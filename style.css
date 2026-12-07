@@ -2,6 +2,7 @@ nav {
   padding: 5px;
 }
 
+
 nav a {
   color: black;
   margin: 0 10px 0 10px;
@@ -12,9 +13,13 @@ nav a {
 }
 
 
+
+
 * {
   font-family: Arial, sans-serif;
 }
+
+
 
 
 a {
@@ -22,21 +27,60 @@ a {
 }
 
 
+
+
 nav a:hover {
   border-bottom: 2px solid red;
 }
 
 
+
+
 .banner {
-  background-color: #ce1126;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  background-color: #000000;
   color: white;
   padding: 15px;
-  border-bottom: 5px solid black;
+  border-bottom: 5px solid rgb(255, 255, 255);
 }
+
+
 
 
 .main {
   font-size: 20px;
   color: black;
   padding: 15px;
+}
+
+body {
+  background-color: #ce1126;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  align-items: stretch;
+  justify-content: space-between;
+
+}
+
+.side-img {
+  width: 300px;
+  height: 100%;
+}
+
+.main p {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 30px;
+  margin: 0;
 }

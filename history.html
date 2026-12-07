@@ -5,7 +5,41 @@
     <link href="style.css" rel="stylesheet" type="text/css" />
     <style>
       body {
-        background-color: white;
+        background-color: #000000;
+        color: #ce1126;
+      }
+      nav {
+        background-color: #ce1126;
+      }
+      nav a {
+        color: #ffffff;
+      }
+      .banner {
+        background-color: #ce1126;
+        color: #ffffff;
+       border-top: 3px solid #ffffff;
+        border-bottom: 3px solid #ffffff;
+
+      }
+      .main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+      }
+      .images {
+        display: flex;
+        justify-content: center;
+        
+      }
+      .main p {
+        color: #ce1126;
+        text-align: center;
+        max-width: 800px;
+        transition: color 0.3s ease;
+      }
+      .main p:hover {
+        color: #ffffff;
       }
     </style>
   </head>
@@ -18,13 +52,16 @@
     </nav>
 
     <div class="banner">
-      <h1>Trinidadian History</h1>
+      <h1>History of Trinidad</h1>
     </div>
 
     <div class="main">
-      <img src="Red House Trinidad.png" alt="Historic architecture in Port of Spain, Trinidad" style="width: 300px; height: auto;">
+      <div class="images">
+        <img src="Red House Trinidad.png" alt="Magnificent Seven Historic Buildings in Port of Spain" style="width: 300px; height: auto;">
+        <img src="History Book.png" alt="Red House Parliament Building in Port of Spain" style="width: 300px; height: auto;">
+      </div>
       <p>
-        Originally inhabited by Indigenous Arawak and Carib peoples, Trinidad was colonized by Spain after Christopher Columbus arrived in 1498 and later came under British rule in 1797. Following the abolition of slavery and the arrival of indentured laborers from India, Trinidad gained independence in 1962 and became a republic in 1976.
+        Originally inhabited by Indigenous Amerindian peoples, Trinidad was colonized by Spain in the late 15th century before coming under British rule in 1797. Following the abolition of slavery and the arrival of indentured laborers from India, China, and Portugal, Trinidad joined with Tobago and gained independence in 1962, becoming a republic in 1976.
       </p>
     </div>
   </body>
